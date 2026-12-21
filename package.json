@@ -80,7 +80,7 @@
         "simple-git-hooks": "2.13.1",
         "ts-loader": "9.5.4",
         "typescript": "5.9.3",
-        "vite": "6.4.1",
+        "vite": "6.4.6",
         "vite-plugin-compression": "0.5.1",
         "vite-svg-loader": "5.1.0",
         "vitest": "3.2.4",
